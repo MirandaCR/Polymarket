@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="'Segoe UI',Arial,sans-serif">
+  <rect width="1000" height="560" fill="#0d1020"/>
+  <text x="500" y="36" font-size="20" font-weight="700" fill="#eeffff" text-anchor="middle">Cómo fluye una decisión, paso a paso</text>
+
+  <!-- FUENTES DE DATOS -->
+  <text x="60" y="80" font-size="12" font-weight="700" fill="#89ddff" letter-spacing="1">1 · FUENTES DE DATOS EN VIVO</text>
+  <g>
+    <rect x="60" y="92" width="180" height="54" rx="8" fill="#1a1f38" stroke="#3b3f58"/>
+    <text x="150" y="115" font-size="12" font-weight="700" fill="#c3e88d" text-anchor="middle">Binance</text>
+    <text x="150" y="133" font-size="9" fill="#676e95" text-anchor="middle">velas 1m/5m, ticks, flujo</text>
+    <rect x="255" y="92" width="180" height="54" rx="8" fill="#1a1f38" stroke="#3b3f58"/>
+    <text x="345" y="115" font-size="12" font-weight="700" fill="#c3e88d" text-anchor="middle">Polymarket</text>
+    <text x="345" y="133" font-size="9" fill="#676e95" text-anchor="middle">precios YES/NO, libro</text>
+    <rect x="450" y="92" width="180" height="54" rx="8" fill="#1a1f38" stroke="#3b3f58"/>
+    <text x="540" y="115" font-size="12" font-weight="700" fill="#c3e88d" text-anchor="middle">Chainlink</text>
+    <text x="540" y="133" font-size="9" fill="#676e95" text-anchor="middle">oráculo de resolución</text>
+  </g>
+
+  <!-- FEATURES -->
+  <text x="60" y="192" font-size="12" font-weight="700" fill="#89ddff" letter-spacing="1">2 · FEATURES (22 señales en 5 escalas de tiempo)</text>
+  <rect x="60" y="204" width="570" height="50" rx="8" fill="#12162a" stroke="#3b3f58"/>
+  <text x="345" y="226" font-size="10" fill="#a6accd" text-anchor="middle">libro Polymarket · lead-lag 15s · momentum 1m · estado del slot · indicadores 5m</text>
+  <text x="345" y="243" font-size="9" fill="#676e95" text-anchor="middle">RSI · MACD · Bollinger · volatilidad · flujo de órdenes · segundos restantes</text>
+
+  <!-- MOTORES -->
+  <text x="60" y="300" font-size="12" font-weight="700" fill="#89ddff" letter-spacing="1">3 · MOTORES DE DECISIÓN (compiten; gana la mayor ventaja)</text>
+  <rect x="60" y="312" width="275" height="60" rx="8" fill="#1a1f38" stroke="#89ddff"/>
+  <text x="197" y="335" font-size="12" font-weight="700" fill="#89ddff" text-anchor="middle">🧠 Modelo XGBoost</text>
+  <text x="197" y="353" font-size="9" fill="#676e95" text-anchor="middle">probabilidad calibrada de dirección</text>
+  <rect x="355" y="312" width="275" height="60" rx="8" fill="#1a1f38" stroke="#676e95" stroke-dasharray="4 3"/>
+  <text x="492" y="335" font-size="12" font-weight="700" fill="#676e95" text-anchor="middle">⚡ Lead-lag (observación)</text>
+  <text x="492" y="353" font-size="9" fill="#676e95" text-anchor="middle">valor justo vs mercado · sin edge probado</text>
+
+  <!-- DECISION -->
+  <text x="60" y="418" font-size="12" font-weight="700" fill="#89ddff" letter-spacing="1">4 · DECISIÓN CUANTITATIVA</text>
+  <rect x="60" y="430" width="570" height="50" rx="8" fill="#12162a" stroke="#3b3f58"/>
+  <text x="345" y="452" font-size="10" fill="#a6accd" text-anchor="middle">ventaja = prob. del modelo − precio del mercado − comisiones</text>
+  <text x="345" y="469" font-size="9" fill="#676e95" text-anchor="middle">si ventaja ≥ umbral → tamaño por medio-Kelly · si no → ESPERA</text>
+
+  <!-- SEGURIDAD (columna derecha) -->
+  <text x="680" y="80" font-size="12" font-weight="700" fill="#ffcb6b" letter-spacing="1">SEGURIDAD (siempre activa)</text>
+  <g font-size="10" fill="#a6accd">
+    <rect x="680" y="92" width="260" height="388" rx="8" fill="#1a1f38" stroke="#ffcb6b" stroke-opacity="0.4"/>
+    <text x="695" y="120">🔒 Modo práctica por defecto</text>
+    <text x="695" y="148">💵 Tope absoluto por apuesta ($5)</text>
+    <text x="695" y="176">📉 Máximo % del saldo por apuesta</text>
+    <text x="695" y="204">🛡️ Freno automático (circuit breaker)</text>
+    <text x="695" y="232">🌫️ Filtro de mercado plano</text>
+    <text x="695" y="260">⏱️ No apostar en el último minuto</text>
+    <text x="695" y="288">🔁 Medición triple-fuente honesta</text>
+    <text x="695" y="316">🤖 Piloto automático con histéresis</text>
+    <text x="695" y="344">🔐 Instancia única (sin duplicados)</text>
+    <text x="695" y="372" font-size="9" fill="#676e95">Cada apuesta se mide contra la</text>
+    <text x="695" y="388" font-size="9" fill="#676e95">realidad de Binance — el sistema</text>
+    <text x="695" y="404" font-size="9" fill="#676e95">nunca se engaña a sí mismo.</text>
+    <text x="695" y="440" font-size="10" fill="#f07178" font-weight="700">Sube a dinero real solo si hay</text>
+    <text x="695" y="456" font-size="10" fill="#f07178" font-weight="700">evidencia verificada de ventaja.</text>
+  </g>
+
+  <!-- flechas -->
+  <g stroke="#3b3f58" stroke-width="1.5" fill="none">
+    <path d="M345 146 L345 204" marker-end="url(#a)"/>
+    <path d="M345 254 L345 312" marker-end="url(#a)"/>
+    <path d="M345 372 L345 430" marker-end="url(#a)"/>
+  </g>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#3b3f58"/></marker></defs>
+</svg>

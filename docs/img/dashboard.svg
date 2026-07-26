@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="'Segoe UI',Arial,sans-serif">
+  <rect width="1200" height="720" fill="#292d3e"/>
+
+  <!-- ═══ HEADER ═══ -->
+  <rect x="0" y="0" width="1200" height="52" fill="#232738"/>
+  <g transform="translate(16,10)">
+    <rect width="32" height="32" rx="8" fill="#12162a"/>
+    <rect x="9" y="11" width="1.5" height="14" fill="#c3e88d"/><rect x="15" y="8" width="1.5" height="13" fill="#f07178"/><rect x="21" y="9" width="1.5" height="15" fill="#c3e88d"/>
+    <rect x="7" y="13" width="5" height="8" rx="1" fill="#c3e88d"/><rect x="13" y="9" width="5" height="7" rx="1" fill="#f07178"/><rect x="19" y="11" width="5" height="9" rx="1" fill="#c3e88d"/>
+    <path d="M5 26 L11 23 L17 25 L27 15" stroke="#89ddff" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="56" y="24" font-size="14" font-weight="700"><tspan fill="#89ddff">BIT</tspan><tspan fill="#c3e88d">BIN</tspan><tspan fill="#676e95" font-size="9" font-weight="400"> QUANT TRADER</tspan></text>
+  <text x="56" y="38" font-size="8" fill="#676e95" letter-spacing="1">BTC 5 MIN · POLYMARKET</text>
+
+  <!-- mode selector -->
+  <rect x="230" y="14" width="80" height="24" rx="4" fill="#89ddff"/>
+  <text x="270" y="30" font-size="10" font-weight="700" fill="#12162a" text-anchor="middle">PRÁCTICA</text>
+  <rect x="312" y="14" width="90" height="24" rx="4" fill="none" stroke="#3b3f58"/>
+  <text x="357" y="30" font-size="10" font-weight="700" fill="#676e95" text-anchor="middle">DINERO REAL</text>
+  <text x="430" y="26" font-size="9" fill="#676e95">SALDO</text>
+  <text x="470" y="30" font-size="15" font-weight="700" fill="#89ddff">$100.00</text>
+  <!-- connections -->
+  <text x="980" y="30" font-size="9" fill="#c3e88d">✓ SISTEMA</text>
+  <text x="1055" y="30" font-size="9" fill="#c3e88d">✓ BTC</text>
+  <text x="1110" y="30" font-size="9" fill="#c3e88d">✓ POLYMARKET</text>
+
+  <!-- ═══ LEFT: CHART ═══ -->
+  <rect x="8" y="60" width="800" height="470" rx="4" fill="#232738"/>
+  <text x="20" y="80" font-size="9" fill="#676e95" letter-spacing="1">₿ BITCOIN EN VIVO</text>
+  <rect x="620" y="70" width="70" height="18" rx="3" fill="none" stroke="#3b3f58"/><text x="655" y="82" font-size="7" fill="#676e95" text-anchor="middle">1 MIN</text>
+  <rect x="694" y="70" width="86" height="18" rx="3" fill="rgba(137,221,255,0.12)" stroke="#89ddff"/><text x="737" y="82" font-size="7" fill="#89ddff" text-anchor="middle">5 MIN · RONDAS</text>
+  <!-- chart canvas -->
+  <rect x="16" y="96" width="784" height="426" fill="#12162a"/>
+  <text x="30" y="128" font-size="26" font-weight="700" fill="#c3e88d">$65,340.18</text>
+  <text x="30" y="146" font-size="10" fill="#c3e88d">▲ 0.42% en 24h · Binance</text>
+  <!-- candles -->
+  <g>
+    <rect x="120" y="330" width="12" height="50" rx="2" fill="#c3e88d"/><rect x="124" y="300" width="3" height="100" fill="#c3e88d"/>
+    <rect x="150" y="300" width="12" height="40" rx="2" fill="#f07178"/><rect x="154" y="280" width="3" height="90" fill="#f07178"/>
+    <rect x="180" y="290" width="12" height="55" rx="2" fill="#c3e88d"/><rect x="184" y="265" width="3" height="100" fill="#c3e88d"/>
+    <rect x="210" y="280" width="12" height="45" rx="2" fill="#c3e88d"/><rect x="214" y="255" width="3" height="95" fill="#c3e88d"/>
+    <rect x="240" y="250" width="12" height="60" rx="2" fill="#f07178"/><rect x="244" y="225" width="3" height="110" fill="#f07178"/>
+    <rect x="270" y="240" width="12" height="50" rx="2" fill="#c3e88d"/><rect x="274" y="215" width="3" height="100" fill="#c3e88d"/>
+    <rect x="300" y="210" width="12" height="65" rx="2" fill="#c3e88d"/><rect x="304" y="185" width="3" height="115" fill="#c3e88d"/>
+    <rect x="330" y="220" width="12" height="45" rx="2" fill="#f07178"/><rect x="334" y="200" width="3" height="90" fill="#f07178"/>
+    <rect x="360" y="200" width="12" height="55" rx="2" fill="#c3e88d"/><rect x="364" y="175" width="3" height="105" fill="#c3e88d"/>
+    <rect x="390" y="180" width="12" height="50" rx="2" fill="#c3e88d"/><rect x="394" y="160" width="3" height="90" fill="#c3e88d"/>
+    <rect x="420" y="190" width="12" height="60" rx="2" fill="#f07178"/><rect x="424" y="165" width="3" height="110" fill="#f07178"/>
+    <rect x="450" y="170" width="12" height="55" rx="2" fill="#c3e88d"/><rect x="454" y="145" width="3" height="105" fill="#c3e88d"/>
+  </g>
+  <!-- price to beat line -->
+  <line x1="16" y1="300" x2="784" y2="300" stroke="#ffcb6b" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="700" y="292" width="84" height="16" rx="2" fill="#ffcb6b"/><text x="742" y="304" font-size="9" font-weight="700" fill="#12162a" text-anchor="middle">A VENCER 65,300</text>
+  <!-- bet markers -->
+  <text x="300" y="175" font-size="9" fill="#c3e88d">✓$12</text>
+  <text x="360" y="165" font-size="9" fill="#c3e88d">✓$9</text>
+  <text x="420" y="270" font-size="9" fill="#f07178">✗$5</text>
+  <line x1="30" y1="497" x2="784" y2="497" stroke="#3b3f58" stroke-width="0.5"/>
+  <text x="140" y="512" font-size="8" fill="#676e95">14:10   14:20   14:30   14:40   14:50   15:00</text>
+
+  <!-- ═══ ACTIVITY FEED ═══ -->
+  <rect x="8" y="534" width="800" height="178" rx="4" fill="#232738"/>
+  <text x="20" y="554" font-size="9" fill="#676e95" letter-spacing="1">📡 ACTIVIDAD EN VIVO</text>
+  <text x="720" y="554" font-size="8" fill="#c3e88d">● en directo</text>
+  <g font-size="9.5">
+    <text x="20" y="576"><tspan fill="#676e95">15:00:34  </tspan><tspan fill="#c3e88d">✅ Ronda terminada: GANÓ +$9.20 (apostó a SUBE)</tspan></text>
+    <text x="20" y="596"><tspan fill="#676e95">14:59:12  </tspan><tspan fill="#ffcb6b">🎯 Apostó $9.57 a que SUBE ▲</tspan></text>
+    <text x="20" y="616"><tspan fill="#676e95">14:55:03  </tspan><tspan fill="#89ddff">🕐 Nueva ronda de 5 minutos abierta</tspan></text>
+    <text x="20" y="636"><tspan fill="#676e95">14:54:40  </tspan><tspan fill="#676e95">🌫️ Mercado plano: hay señal pero BTC casi no se mueve</tspan></text>
+    <text x="20" y="656"><tspan fill="#676e95">14:50:31  </tspan><tspan fill="#f07178">❌ Ronda terminada: PERDIÓ −$5.01 (apostó a BAJA)</tspan></text>
+    <text x="20" y="676"><tspan fill="#676e95">14:45:18  </tspan><tspan fill="#c084fc">🧠 El cerebro se re-entrenó con 20,920 ejemplos</tspan></text>
+  </g>
+
+  <!-- ═══ RIGHT COLUMN ═══ -->
+  <!-- controls -->
+  <rect x="816" y="60" width="376" height="44" rx="4" fill="#232738"/>
+  <rect x="826" y="70" width="90" height="24" rx="4" fill="none" stroke="#f78c6c"/><text x="871" y="86" font-size="9" font-weight="700" fill="#f78c6c" text-anchor="middle">⏸ PAUSAR</text>
+  <rect x="922" y="70" width="70" height="24" rx="4" fill="rgba(137,221,255,0.08)" stroke="#89ddff"/><text x="957" y="86" font-size="9" font-weight="700" fill="#89ddff" text-anchor="middle">🤖 AUTO</text>
+  <rect x="998" y="70" width="60" height="24" rx="4" fill="none" stroke="#3b3f58"/><text x="1028" y="86" font-size="9" font-weight="700" fill="#676e95" text-anchor="middle">♻ RESET</text>
+  <text x="1180" y="86" font-size="9" fill="#676e95" text-anchor="end">próx. ≤ <tspan fill="#89ddff" font-weight="700">$10</tspan></text>
+
+  <!-- AHORA MISMO -->
+  <rect x="816" y="110" width="376" height="200" rx="4" fill="#232738"/>
+  <text x="828" y="130" font-size="9" fill="#676e95" letter-spacing="1">⚡ AHORA MISMO</text>
+  <circle cx="875" cy="185" r="34" fill="none" stroke="#3b3f58" stroke-width="5"/>
+  <circle cx="875" cy="185" r="34" fill="none" stroke="#89ddff" stroke-width="5" stroke-dasharray="150 214" transform="rotate(-90 875 185)"/>
+  <text x="875" y="188" font-size="16" font-weight="700" fill="#eeffff" text-anchor="middle">2:14</text>
+  <text x="875" y="202" font-size="6" fill="#676e95" text-anchor="middle">TERMINA EN</text>
+  <text x="925" y="150" font-size="10" font-weight="700" fill="#eeffff">¿Bitcoin cierra por</text>
+  <text x="925" y="164" font-size="10" font-weight="700" fill="#eeffff">ENCIMA del precio a vencer?</text>
+  <rect x="925" y="174" width="120" height="40" rx="4" fill="rgba(195,232,141,0.08)" stroke="#c3e88d"/>
+  <text x="985" y="188" font-size="8" fill="#676e95" text-anchor="middle">SUBE</text><text x="985" y="205" font-size="15" font-weight="700" fill="#c3e88d" text-anchor="middle">54%</text>
+  <rect x="1052" y="174" width="120" height="40" rx="4" fill="rgba(240,113,120,0.08)" stroke="#f07178"/>
+  <text x="1112" y="188" font-size="8" fill="#676e95" text-anchor="middle">BAJA</text><text x="1112" y="205" font-size="15" font-weight="700" fill="#f07178" text-anchor="middle">50%</text>
+  <!-- brain opinion -->
+  <rect x="828" y="230" width="352" height="34" rx="4" fill="#12162a"/>
+  <text x="838" y="244" font-size="9" fill="#676e95">🧠 El cerebro ve: <tspan fill="#c3e88d" font-weight="700">SUBE ▲ 63%</tspan></text>
+  <text x="1170" y="244" font-size="9" font-weight="700" fill="#c3e88d" text-anchor="end">ventaja 9.1%</text>
+  <text x="838" y="258" font-size="8" fill="#676e95">se apuesta solo cuando el cerebro y el mercado difieren</text>
+  <rect x="828" y="270" width="352" height="30" rx="4" fill="#12162a"/>
+  <text x="838" y="289" font-size="9" fill="#676e95">🎯 Apuesta en juego: <tspan fill="#ffcb6b" font-weight="700">$9.57 a que SUBE</tspan></text>
+
+  <!-- RESULTADOS -->
+  <rect x="816" y="316" width="376" height="150" rx="4" fill="#232738"/>
+  <text x="828" y="336" font-size="9" fill="#676e95" letter-spacing="1">📊 RESULTADOS DE LA SESIÓN</text>
+  <text x="1180" y="336" font-size="8" fill="#676e95" text-anchor="end">dinero de práctica</text>
+  <rect x="828" y="344" width="172" height="44" rx="4" fill="#12162a"/>
+  <text x="838" y="360" font-size="7" fill="#676e95">DINERO DE PRÁCTICA</text><text x="838" y="380" font-size="16" font-weight="700" fill="#89ddff">$100.00</text>
+  <rect x="1008" y="344" width="172" height="44" rx="4" fill="#12162a"/>
+  <text x="1018" y="360" font-size="7" fill="#676e95">RESULTADO HOY</text><text x="1018" y="380" font-size="16" font-weight="700" fill="#c3e88d">+$0.00</text>
+  <rect x="828" y="394" width="352" height="30" rx="4" fill="#12162a"/>
+  <text x="838" y="406" font-size="8" fill="#676e95">MEDICIÓN CONFIABLE (triple-fuente honesta)</text>
+  <text x="1170" y="413" font-size="10" font-weight="700" fill="#ffcb6b" text-anchor="end">50.9%  ·  283 apuestas</text>
+  <rect x="828" y="428" width="352" height="30" rx="4" fill="#12162a"/>
+  <text x="838" y="441" font-size="8" fill="#eeffff">🧠 CEREBRO · <tspan fill="#c3e88d">ENTRENADO</tspan></text>
+  <rect x="838" y="447" width="200" height="4" rx="2" fill="#3b3f58"/><rect x="838" y="447" width="120" height="4" rx="2" fill="#89ddff"/>
+
+  <!-- HISTORIAL -->
+  <rect x="816" y="472" width="376" height="240" rx="4" fill="#232738"/>
+  <text x="828" y="492" font-size="9" fill="#676e95" letter-spacing="1">🧾 HISTORIAL DE APUESTAS</text>
+  <g font-size="9">
+    <rect x="826" y="500" width="356" height="26" rx="4" fill="rgba(255,203,107,0.06)" stroke="#ffcb6b"/>
+    <text x="836" y="517" fill="#eeffff">● <tspan fill="#ffcb6b" font-weight="700">EN JUEGO</tspan> · $9.57 a que <tspan fill="#c3e88d">SUBE ▲</tspan></text>
+    <text x="836" y="546" fill="#676e95">14:55  $9.20 a que SUBE ▲</text><text x="1170" y="546" fill="#c3e88d" font-weight="700" text-anchor="end">✓ GANÓ +$9.20</text>
+    <text x="836" y="570" fill="#676e95">14:50  $5.01 a que BAJA ▼</text><text x="1170" y="570" fill="#f07178" font-weight="700" text-anchor="end">✗ PERDIÓ −$5.01</text>
+    <text x="836" y="594" fill="#676e95">14:45  $8.30 a que SUBE ▲</text><text x="1170" y="594" fill="#c3e88d" font-weight="700" text-anchor="end">✓ GANÓ +$8.30</text>
+    <text x="836" y="618" fill="#676e95">14:40  $9.16 a que BAJA ▼</text><text x="1170" y="618" fill="#c3e88d" font-weight="700" text-anchor="end">✓ GANÓ +$9.16</text>
+    <text x="836" y="642" fill="#676e95">14:35  $7.09 a que SUBE ▲</text><text x="1170" y="642" fill="#f07178" font-weight="700" text-anchor="end">✗ PERDIÓ −$7.09</text>
+    <text x="836" y="666" fill="#676e95">14:30  $9.50 a que BAJA ▼</text><text x="1170" y="666" fill="#c3e88d" font-weight="700" text-anchor="end">✓ GANÓ +$9.50</text>
+    <text x="836" y="690" fill="#676e95">14:25  $6.40 a que SUBE ▲</text><text x="1170" y="690" fill="#f07178" font-weight="700" text-anchor="end">✗ PERDIÓ −$6.40</text>
+  </g>
+</svg>

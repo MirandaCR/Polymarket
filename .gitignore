@@ -1,0 +1,70 @@
+# ── Secretos — NUNCA subir ────────────────────────────────
+.env
+.env.local
+**/.env
+**/.env.local
+*.key
+*.pem
+*.p12
+*_secret*
+*private_key*
+
+# ── Datos de runtime (historial de trading, privado del usuario) ──
+data/*.jsonl
+data/*.json
+data/*.bak
+data/*.pre-*
+!data/.gitkeep
+
+# ── Modelos entrenados (binarios grandes, regenerables) ───
+models/*.json
+models/*.pkl
+models/*.bin
+models/*.bak
+!models/.gitkeep
+
+# ── Backups ───────────────────────────────────────────────
+*.bak
+*.backup
+*~
+
+# ── Python ────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg
+
+# ── Logs ──────────────────────────────────────────────────
+logs/
+*.log
+!logs/.gitkeep
+
+# ── Next.js / Node ────────────────────────────────────────
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+frontend/build/
+node_modules/
+
+# ── OS ────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Scratchpad / temp ─────────────────────────────────────
+scratchpad/
+tmp/
+temp/
+.claude
+# El frontend es parte del repo, no un submódulo

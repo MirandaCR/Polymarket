@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  /* Palenight palette */
+  --bg: #292D3E;
+  --bg-card: #1b1e2b;
+  --bg-card2: #232738;
+  --border: #3b3f58;
+  --border-bright: #4e5579;
+  --green: #c3e88d;
+  --green-dim: #9ccc65;
+  --red: #f07178;
+  --blue: #82aaff;
+  --purple: #c792ea;
+  --cyan: #89ddff;
+  --orange: #f78c6c;
+  --yellow: #ffcb6b;
+  --text: #a6accd;
+  --text-dim: #767c9d;
+  --text-muted: #676e95;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  overscroll-behavior: none;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'JetBrains Mono', 'Consolas', 'Courier New', monospace;
+  font-size: 12px;
+  overflow: hidden;
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.8); }
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes flash-bg {
+  0% { background-color: rgba(195, 232, 141, 0.15); }
+  100% { background-color: transparent; }
+}
+
+.animate-pulse-dot { animation: pulse-dot 1.5s infinite; }
+.animate-slide-in { animation: slide-in 0.3s ease; }
+
+/* Panel chrome — consistent card look reused across the dashboard */
+.panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  background: var(--bg-card);
+}
+
+.panel-header {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--border);
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}

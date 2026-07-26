@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1020"/>
+      <stop offset="1" stop-color="#1a1f38"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#89ddff"/>
+      <stop offset="1" stop-color="#c3e88d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- faint candlestick backdrop -->
+  <g opacity="0.10">
+    <rect x="740" y="150" width="14" height="60" rx="3" fill="#c3e88d"/><rect x="745" y="120" width="4" height="120" fill="#c3e88d"/>
+    <rect x="780" y="110" width="14" height="70" rx="3" fill="#f07178"/><rect x="785" y="90" width="4" height="120" fill="#f07178"/>
+    <rect x="820" y="130" width="14" height="55" rx="3" fill="#c3e88d"/><rect x="825" y="100" width="4" height="120" fill="#c3e88d"/>
+    <rect x="860" y="100" width="14" height="80" rx="3" fill="#c3e88d"/><rect x="865" y="70" width="4" height="140" fill="#c3e88d"/>
+    <rect x="900" y="90" width="14" height="60" rx="3" fill="#f07178"/><rect x="905" y="60" width="4" height="120" fill="#f07178"/>
+    <rect x="940" y="70" width="14" height="90" rx="3" fill="#c3e88d"/><rect x="945" y="45" width="4" height="140" fill="#c3e88d"/>
+    <rect x="980" y="55" width="14" height="70" rx="3" fill="#c3e88d"/><rect x="985" y="30" width="4" height="130" fill="#c3e88d"/>
+  </g>
+
+  <!-- logo mark -->
+  <g transform="translate(70,90)">
+    <rect width="120" height="120" rx="26" fill="#12162a" stroke="#3b3f58" stroke-width="2"/>
+    <rect x="34" y="38" width="5" height="56" rx="2.5" fill="#c3e88d" opacity="0.85"/>
+    <rect x="58" y="22" width="5" height="50" rx="2.5" fill="#f07178" opacity="0.85"/>
+    <rect x="82" y="30" width="5" height="60" rx="2.5" fill="#c3e88d" opacity="0.85"/>
+    <rect x="26" y="50" width="20" height="30" rx="5" fill="#c3e88d"/>
+    <rect x="50" y="32" width="20" height="24" rx="5" fill="#f07178"/>
+    <rect x="74" y="42" width="20" height="34" rx="5" fill="#c3e88d"/>
+    <path d="M16 98 L42 84 L64 92 L104 56" stroke="#89ddff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="104" cy="56" r="7" fill="#89ddff"/>
+  </g>
+
+  <!-- title -->
+  <text x="230" y="130" font-family="'Segoe UI',Arial,sans-serif" font-size="54" font-weight="800" fill="#ffffff">
+    <tspan fill="#89ddff">Bit</tspan><tspan fill="#c3e88d">Bin</tspan><tspan fill="#a6accd" font-weight="400" font-size="30"> Quant Trader</tspan>
+  </text>
+  <text x="232" y="172" font-family="'Segoe UI',Arial,sans-serif" font-size="22" fill="#676e95">
+    Bot cuantitativo para mercados binarios de Bitcoin en Polymarket
+  </text>
+  <text x="232" y="212" font-family="'Consolas',monospace" font-size="16" fill="#ffcb6b">
+    Python · FastAPI · XGBoost · Next.js · medición honesta triple-fuente
+  </text>
+  <rect x="232" y="235" width="360" height="3" rx="1.5" fill="url(#line)"/>
+</svg>
